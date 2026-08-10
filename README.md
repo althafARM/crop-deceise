@@ -11,7 +11,7 @@ grounded treatment plan — built for **IT41043: Intelligent Systems
 **Project type:** Option A — real-world problem (supports smallholder
 chilli farmers / agricultural extension use cases).
 
-**Live app:** _add your Streamlit Cloud URL here after deployment_
+**Live app:** https://crop-deceise-arm.streamlit.app/
 **Repo:** https://github.com/althafARM/crop-deceise.git
 
 ---
